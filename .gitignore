@@ -1,0 +1,46 @@
+# ──────────────────────────────────────────────────────────────
+# Data, caches, and model artefacts — never commit.
+# The repo holds code and documentation only; everything here is
+# either raw input or regenerable output. ~40 GB in total.
+# ──────────────────────────────────────────────────────────────
+
+*.csv
+*.tsv
+*.pkl
+*.npz
+*.xml
+*.sqlite
+*.json
+*.txt
+*.log
+*.pid
+*.html
+
+# Exceptions: dependency manifest and the two small summary files
+# that README.md and PIPELINE.md link to.
+!requirements.txt
+!citation_pipeline/output/coverage_report.txt
+!citation_pipeline/output/integrated_evans_shi_summary.txt
+
+# Large directories, excluded wholesale
+Raw_data/
+heatmap-lines/data/
+heatmap-lines/figures/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS and editor noise
+.DS_Store
+.vscode/
+.idea/
+*.swp

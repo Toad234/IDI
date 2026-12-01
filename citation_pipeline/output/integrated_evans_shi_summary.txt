@@ -1,0 +1,68 @@
+========================================================================
+INTEGRATED ANALYSIS — CONTEXT, CONTENT, CITATION (317k cohort)
+Generated: 2026-07-14 07:22 UTC
+========================================================================
+
+Rows (inner novelty join): 317,779 context, 317,779 content
+Integrated table rows:     317,779
+
+Top normalization: each pillar divided by its column maximum (equal weight
+in composite_equal_weight = mean of pillar *_norm columns).
+
+── Pillar maxima (raw, used for top-normalize) ──
+  context_novelty                           max=100  mean=1.39967  non-null=317,779
+  content_novelty                           max=100  mean=0.254879  non-null=317,779
+  total_citations_in_corpus                 max=1560  mean=1.88416  non-null=317,779
+  persistence_fraction                      max=5  mean=0.318184  non-null=145,394
+  replacement_score_full_depth1             max=94.9495  mean=7.09317  non-null=202,621
+
+── Normalized pillar means (should be << 1 except spread) ──
+  context_novelty_norm                      mean=0.0140
+  content_novelty_norm                      mean=0.0025
+  total_citations_in_corpus_norm            mean=0.0012
+  persistence_fraction_norm                 mean=0.0291
+  replacement_score_full_depth1_norm        mean=0.0476
+
+Composite equal-weight: mean=0.0189  max=0.3368
+
+── Coverage flags ──
+  Has ≥1 in-corpus citation: 145,396  (45.8%)
+  Has replacement depth-1 score: 202,621  (63.8%)
+
+── Top 25 by composite_equal_weight ──
+  rank  pmid       year  composite  ctx_n  cnt_n  cit_n  pers_n  repl_n
+     1  25924834    2015  0.3368  0.168  0.000  1.000  0.218  0.298
+     2  18582931    2008  0.3078  0.000  0.000  0.406  0.200  0.933
+     3  25813885    2015  0.3065  0.515  0.000  0.014  0.145  0.858
+     4  26563120    2016  0.2856  0.467  0.000  0.059  0.200  0.702
+     5  26903338    2016  0.2855  0.017  0.006  0.395  0.220  0.789
+     6  26604824    2015  0.2799  0.227  0.000  0.103  0.182  0.888
+     7  22378855    2012  0.2745  0.015  0.000  0.181  0.186  0.990
+     8  30883058    2019  0.2725  0.000  0.000  0.179  0.229  0.954
+     9  25788514    2015  0.2697  0.525  0.000  0.010  0.127  0.687
+    10  18311574    2008  0.2674  0.006  0.000  0.254  0.211  0.866
+    11  26707365    2016  0.2650  0.033  0.000  0.314  0.200  0.778
+    12  27380959    2016  0.2634  0.217  0.002  0.091  0.180  0.826
+    13  22687371    2012  0.2568  0.102  0.000  0.070  0.186  0.926
+    14  26361969    2015  0.2551  0.056  0.000  0.060  0.200  0.960
+    15  19638912    2009  0.2538  0.028  0.000  0.497  0.188  0.556
+    16  12717402    2003  0.2524  0.058  0.000  0.042  0.183  0.979
+    17  38264914    2024  0.2523  1.000  0.000  0.023  0.200  0.038
+    18  19916210    2009  0.2506  0.005  0.012  0.060  0.176  1.000
+    19  12894008    2003  0.2506  0.010  0.001  0.070  0.174  0.998
+    20  21311399    2012  0.2498  0.000  0.000  0.073  0.200  0.976
+    21  24670166    2014  0.2482  0.000  0.002  0.108  0.200  0.931
+    22  18279766    2008  0.2471  0.022  0.000  0.053  0.189  0.971
+    23  30483135    2018  0.2470  0.230  0.000  0.013  0.150  0.843
+    24  39866113    2025  0.2468  1.000  0.000  0.008  0.200  0.026
+    25  26427566    2016  0.2463  0.003  0.015  0.121  0.200  0.893
+
+── Pearson correlation (raw pillars) ──
+  context_novelty                   1.000 -0.008  0.019  0.119 -0.038
+  content_novelty                  -0.008  1.000 -0.012  0.023 -0.024
+  total_citations_in_corpus         0.019 -0.012  1.000  0.385  0.385
+  persistence_fraction              0.119  0.023  0.385  1.000  0.231
+  replacement_score_full_depth1    -0.038 -0.024  0.385  0.231  1.000
+
+Wrote /Users/oliver/Desktop/McGill/IDI/total/citation_pipeline/output/integrated_evans_shi_analysis.csv
+========================================================================

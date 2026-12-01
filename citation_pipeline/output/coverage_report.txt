@@ -1,0 +1,20 @@
+======================================================================
+CITATION PIPELINE – COVERAGE REPORT
+======================================================================
+
+Total papers in corpus (merged PMIDs):              392,290
+Papers with outgoing cited PMIDs in merged:         336,011  (85.7%)
+Citation edges (both papers in corpus):               668,452
+  matched by PMID:                                   668,452
+  matched by title:                                        0
+
+Papers with ≥1 later citation in corpus:             167,699  (42.7%)
+Papers with valid relevance metrics:                  392,290  (100.0%)
+Papers with valid depth-1 replacement:                210,023  (53.5%)
+Papers with valid depth-2 replacement:                210,023  (53.5%)
+Papers with valid depth-3 replacement:                210,023  (53.5%)
+
+Evans & Shi papers after joining:                     317,779
+Evans & Shi with replacement (depth 1):               202,621
+
+======================================================================
